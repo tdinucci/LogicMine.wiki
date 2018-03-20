@@ -1,6 +1,8 @@
 ## Mine
 
-A mine is a logical grouping of shafts.  This grouping will typically be based on some application data type. For example, you may have one mine that contains shafts which deal with Cat objects and another that deals with Dog objects.
+A mine is a logical grouping of shafts.  This grouping will typically be based on some application data type. For example, you may have one mine that contains shafts which deal with Cat objects, another that deals with Dog objects and another that handles Widgets.
+
+![Example mine](https://github.com/tdinucci/LogicMine/blob/master/Doc/Images/Mine_Layers.JPG)
 
 ## Shaft
 
@@ -30,3 +32,10 @@ Baskets may communicate with the shaft and even with one another.  They do this 
 
 Baskets also record details of each waypoint they visit and make it possible to log detailed tracing information if you wish.
 
+## Layers
+
+Shafts are obviously a vertical structure and they allow for the creation of modular processing pipelines.  This vertical structure however is specific to a single shaft, meaning, if you have 10 application data type and you provide 5 operations on each type that you would have 10 mines, which each have 5 shafts.  In other words, you would need 50 individually crafted shafts.
+
+In certain cases you will want to have shafts which are completely dedicated to a single operation however in many other cases you will not want, nor need, the overhead associated with maintaining many completely distinct shafts.
+
+A layer is a horizontal slice through a mine which contains a set of related waypoints.  For example, you may have one layer which provides caching facilities, another which contains a data access framework, etc. Each of these layers can be slotted into a mine and this will effectively add the waypoints from this layer into all compatible shafts.  At the same time however you retain the ability to be able to customise individual shafts as required.
