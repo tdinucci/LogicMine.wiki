@@ -1,5 +1,3 @@
-## REST
-
 The LogicMine.Api project is a framework for building API's bases on REST principles.  Put as simply as possible, you have a small number of core operations and you submit and retrieve resources using these.  This is in contrast to RPC where you have a high number of core operations.
 
 A couple of the main issues with RPC are:
