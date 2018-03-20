@@ -1,1 +1,3 @@
-TODO
+This builds upon LogicMine.Api.Data and provides functionality targeted at Sqlite
+
+...
