@@ -1,3 +1,6 @@
+## This Wiki is for LogicMine v1.  Development of V2 (on master) is nearing completion and renders this documentation invalid. This Wiki will be updated in due course.
+
+
 The LogicMine project is attempting to deliver a highly extensible framework which .Net (Standard 2.0) applications can be built upon.
 
 At it's core is a data structure called a _mine_ which is basically a collection of processing pipelines, called _shafts_.  These shafts contain one or more units of work, _waypoints_, and requests and responses flow through these.
