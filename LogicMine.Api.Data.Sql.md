@@ -1,3 +1,0 @@
-This builds upon LogicMine.Api.Data and provides functionality targeted at Microsoft SQL Server
-
-...
